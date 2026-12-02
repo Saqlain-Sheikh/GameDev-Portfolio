@@ -39,32 +39,27 @@ I enjoy developing gameplay mechanics, implementing character controllers, worki
 ## Game Development Projects
 
 ### 1. Arrow Puzzle Game
-
 A 2D puzzle game featuring arrow-based movement and puzzle-solving mechanics.
 
 **Technologies:** Unity, C#
 
 ### 2. Open World Car Simulator
-
 A 3D driving project featuring vehicle controls, character movement, and vehicle enter/exit functionality.
 
 **Technologies:** Unity, C#, RCC, Invector
 
-### 3. Horror AI Game
+### 3. Bowling Game
+A bowling game featuring ball movement, pin collisions, and physics-based gameplay mechanics.
 
-A horror game prototype featuring enemy AI navigation, player detection, and chasing behavior.
-
-**Technologies:** Unity, C#, NavMesh
+**Technologies:** Unity, C#, Rigidbody Physics
 
 ### 4. Bottle Flip Game
-
 A physics-based 3D game featuring bottle jumping and platform mechanics.
 
 **Technologies:** Unity, C#, Rigidbody Physics
 
-### 5. Maze Navigation Game
-
-A 3D maze project featuring multiple moving objects and destination-based navigation.
+### 5. Quiz Game
+An interactive quiz game featuring multiple-choice questions, answer selection, and scoring mechanics.
 
 **Technologies:** Unity, C#
 
