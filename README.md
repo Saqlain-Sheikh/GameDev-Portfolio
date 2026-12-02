@@ -1,4 +1,4 @@
-﻿# Muhammad Saqlain Adeel
+# Muhammad Saqlain Adeel
 ### Unity Game Developer | C# Programmer
 
 Welcome to my Game Development Portfolio!
@@ -39,26 +39,31 @@ I enjoy developing gameplay mechanics, implementing character controllers, worki
 ## Game Development Projects
 
 ### 1. Arrow Puzzle Game
+
 A 2D puzzle game featuring arrow-based movement and puzzle-solving mechanics.
 
 **Technologies:** Unity, C#
 
 ### 2. Open World Car Simulator
+
 A 3D driving project featuring vehicle controls, character movement, and vehicle enter/exit functionality.
 
 **Technologies:** Unity, C#, RCC, Invector
 
 ### 3. Horror AI Game
+
 A horror game prototype featuring enemy AI navigation, player detection, and chasing behavior.
 
 **Technologies:** Unity, C#, NavMesh
 
 ### 4. Bottle Flip Game
+
 A physics-based 3D game featuring bottle jumping and platform mechanics.
 
 **Technologies:** Unity, C#, Rigidbody Physics
 
 ### 5. Maze Navigation Game
+
 A 3D maze project featuring multiple moving objects and destination-based navigation.
 
 **Technologies:** Unity, C#
@@ -67,7 +72,8 @@ A 3D maze project featuring multiple moving objects and destination-based naviga
 
 ## Professional Experience
 
-**Game Development Intern**  
+**Game Development Intern**
+
 5 Months of Internship Experience
 
 - Developed interactive gameplay mechanics using Unity and C#.
