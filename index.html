@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Saqlain Adeel – Unity Game Developer</title>
+<meta name="description" content="Unity game developer and C# programmer. 2D and 3D games, gameplay mechanics, AI navigation.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪙</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14183a;--panel:#1d2250;--line:#343b7a;--text:#e4e6fa;--muted:#a3a8d6;--gold:#f5b83d;--coral:#ff6b5b}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 1.05rem/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif;line-height:1.1}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 0;gap:1rem;flex-wrap:wrap}
+nav b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem}
+nav div{display:flex;gap:1.3rem}
+nav a{text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--gold)}
+.hero{padding:3rem 0 2.5rem;display:grid;gap:2rem}
+.hero h1{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:800;letter-spacing:-.02em}
+.hero p{max-width:34em;color:var(--muted);font-size:1.15rem;margin-top:1rem}
+.btns{display:flex;gap:.8rem;margin-top:1.5rem;flex-wrap:wrap}
+.btn{padding:.75rem 1.3rem;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--gold)}
+.btn.main{background:var(--gold);color:#14183a}
+.btn:hover{background:var(--coral);border-color:var(--coral);color:#fff}
+.game{background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:.8rem}
+.game header{display:flex;justify-content:space-between;font-weight:600;padding:.1rem .3rem .6rem;gap:1rem;flex-wrap:wrap}
+.game header span:last-child{color:var(--muted);font-weight:400}
+canvas{width:100%;height:auto;display:block;border-radius:8px;background:#10143a;touch-action:none;cursor:crosshair}
+section{padding:3.2rem 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:1.4rem}
+.about{display:grid;gap:2rem;grid-template-columns:1.2fr 1fr}
+.about ul{list-style:none;padding:0;display:grid;gap:.5rem}
+.about li{padding:.6rem .9rem;background:var(--panel);border-radius:8px}
+table{border-collapse:collapse;width:100%}
+td,th{text-align:left;padding:.65rem .5rem;border-bottom:1px solid var(--line)}
+th{color:var(--gold);width:38%;font-weight:600}
+.proj{display:grid;gap:1.1rem;margin-bottom:2.8rem}
+.proj h3{font-size:1.7rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.tags span{font-size:.88rem;padding:.2rem .7rem;border:1px solid var(--gold);color:var(--gold);border-radius:99px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.8rem}
+.shots a{display:block;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:linear-gradient(135deg,var(--panel),var(--line));border:1px solid var(--line)}
+.shots img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
+.shots a:hover img{transform:scale(1.05)}
+.exp li{margin:.4rem 0 .4rem 1.2rem}
+.chips{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.chips span{background:var(--panel);padding:.4rem .9rem;border-radius:8px}
+footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);color:var(--muted)}
+.contact a{font-size:clamp(1.3rem,4vw,2rem);font-family:"Bricolage Grotesque",sans-serif;font-weight:600;color:var(--gold)}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Saqlain Adeel</b><div><a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+
+<div class="hero">
+  <div>
+    <h1>Unity game developer who ships playable things.</h1>
+    <p>I’m Muhammad Saqlain Adeel, a C# programmer with 6 months of internship experience building 2D and 3D games, character and vehicle controllers, and enemy AI.</p>
+    <div class="btns"><a class="btn main" href="#projects">See my games</a><a class="btn" href="mailto:saqlainadeel1@gmail.com">Email me</a></div>
+  </div>
+  <div class="game" aria-label="Mini coin collecting game">
+    <header><span>Coins: <b id="score">0</b></span><span>Move your mouse, finger or arrow keys to collect coins</span></header>
+    <canvas id="cv" width="960" height="320"></canvas>
+  </div>
+</div>
+
+<section id="projects">
+  <h2>Games I’ve built</h2>
+
+  <article class="proj">
+    <div><h3>Coin Collection Game</h3><p>A 3D coin collection game with player movement, collectible coins and core gameplay mechanics.</p><div class="tags"><span>Unity</span><span>C#</span></div></div>
+    <div class="shots"><a href="Screenshots/Coin%20Collection-Game/coin%201.png"><img loading="lazy" alt="Coin Collection screenshot 1" src="Screenshots/Coin%20Collection-Game/coin%201.png"></a><a href="Screenshots/Coin%20Collection-Game/coin%202.png"><img loading="lazy" alt="Coin Collection screenshot 2" src="Screenshots/Coin%20Collection-Game/coin%202.png"></a><a href="Screenshots/Coin%20Collection-Game/coin%203.png"><img loading="lazy" alt="Coin Collection screenshot 3" src="Screenshots/Coin%20Collection-Game/coin%203.png"></a></div>
+  </article>
+
+  <article class="proj">
+    <div><h3>Bird Smash Adventure</h3><p>An action 3D game with bird-smashing gameplay, interactive environments and multiple levels.</p><div class="tags"><span>Unity</span><span>C#</span><span>Rigidbody physics</span></div></div>
+    <div class="shots"><a href="Screenshots/Bird%20Smash%20Adventure-Game/bird%201.png"><img loading="lazy" alt="Bird Smash screenshot 1" src="Screenshots/Bird%20Smash%20Adventure-Game/bird%201.png"></a><a href="Screenshots/Bird%20Smash%20Adventure-Game/bird%202.png"><img loading="lazy" alt="Bird Smash screenshot 2" src="Screenshots/Bird%20Smash%20Adventure-Game/bird%202.png"></a><a href="Screenshots/Bird%20Smash%20Adventure-Game/bird%203.png"><img loading="lazy" alt="Bird Smash screenshot 3" src="Screenshots/Bird%20Smash%20Adventure-Game/bird%203.png"></a></div>
+  </article>
+
+  <article class="proj">
+    <div><h3>Bowling Game</h3><p>A physics-based bowling game with ball movement and pin collisions.</p><div class="tags"><span>Unity</span><span>C#</span><span>Rigidbody physics</span></div></div>
+    <div class="shots"><a href="Screenshots/Bowling-Game/bowling%201.png"><img loading="lazy" alt="Bowling Game screenshot 1" src="Screenshots/Bowling-Game/bowling%201.png"></a><a href="Screenshots/Bowling-Game/bowling%202.png"><img loading="lazy" alt="Bowling Game screenshot 2" src="Screenshots/Bowling-Game/bowling%202.png"></a><a href="Screenshots/Bowling-Game/bowling%203.png"><img loading="lazy" alt="Bowling Game screenshot 3" src="Screenshots/Bowling-Game/bowling%203.png"></a></div>
+  </article>
+
+  <article class="proj">
+    <div><h3>Bottle Flip Game</h3><p>A physics-based 3D game where you flip a bottle across platforms.</p><div class="tags"><span>Unity</span><span>C#</span><span>Rigidbody physics</span></div></div>
+    <div class="shots"><a href="Screenshots/Bottle-Flip/bottle%201.png"><img loading="lazy" alt="Bottle Flip screenshot 1" src="Screenshots/Bottle-Flip/bottle%201.png"></a><a href="Screenshots/Bottle-Flip/bottle%202.png"><img loading="lazy" alt="Bottle Flip screenshot 2" src="Screenshots/Bottle-Flip/bottle%202.png"></a><a href="Screenshots/Bottle-Flip/bottle%203.png"><img loading="lazy" alt="Bottle Flip screenshot 3" src="Screenshots/Bottle-Flip/bottle%203.png"></a></div>
+  </article>
+
+  <article class="proj">
+    <div><h3>Quiz Game</h3><p>An interactive quiz with multiple-choice questions, answer selection and scoring.</p><div class="tags"><span>Unity</span><span>C#</span></div></div>
+    <div class="shots"><a href="Screenshots/Quiz-Game/quiz%201.png"><img loading="lazy" alt="Quiz Game screenshot 1" src="Screenshots/Quiz-Game/quiz%201.png"></a><a href="Screenshots/Quiz-Game/quiz%202.png"><img loading="lazy" alt="Quiz Game screenshot 2" src="Screenshots/Quiz-Game/quiz%202.png"></a><a href="Screenshots/Quiz-Game/quiz%203.png"><img loading="lazy" alt="Quiz Game screenshot 3" src="Screenshots/Quiz-Game/quiz%203.png"></a></div>
+  </article>
+</section>
+
+<section id="about">
+  <h2>About and skills</h2>
+  <div class="about">
+    <ul>
+      <li>2D and 3D game development in Unity</li>
+      <li>AI navigation and enemy detection with NavMesh</li>
+      <li>Character controllers (Invector) and vehicle controllers (RCC)</li>
+      <li>Gameplay mechanics and level design</li>
+    </ul>
+    <table>
+      <tr><th>Engine</th><td>Unity</td></tr>
+      <tr><th>Language</th><td>C#</td></tr>
+      <tr><th>Physics</th><td>Rigidbody, Colliders</td></tr>
+      <tr><th>Version control</th><td>Git, GitHub</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <h3>Game Development Intern · 6 months</h3>
+  <ul class="exp" style="margin-top:.8rem">
+    <li>Built interactive gameplay mechanics with Unity and C#.</li>
+    <li>Worked on both 2D and 3D game projects.</li>
+    <li>Implemented character and vehicle controller systems.</li>
+    <li>Integrated third-party Unity assets.</li>
+    <li>Worked on AI navigation and gameplay logic.</li>
+  </ul>
+  <div class="chips"><span>Unity Engine</span><span>Visual Studio</span><span>GitHub Desktop</span><span>Git</span></div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let’s build something</h2>
+  <p><a href="mailto:saqlainadeel1@gmail.com">saqlainadeel1@gmail.com</a></p>
+  <p style="margin-top:.6rem"><a href="https://github.com/Saqlain-Sheikh" style="font-size:1.1rem">github.com/Saqlain-Sheikh</a></p>
+</section>
+</div>
+<footer><div class="wrap">© 2026 Muhammad Saqlain Adeel</div></footer>
+
+<script>
+(function(){
+  var cv=document.getElementById('cv'),c=cv.getContext('2d'),W=cv.width,H=cv.height;
+  var p={x:W/2,y:H/2,s:34},t={x:W/2,y:H/2},coins=[],score=0,keys={},el=document.getElementById('score');
+  function spawn(){coins.push({x:40+Math.random()*(W-80),y:40+Math.random()*(H-80),r:14,ph:Math.random()*6})}
+  for(var i=0;i<5;i++)spawn();
+  function pos(e){var r=cv.getBoundingClientRect(),pt=e.touches?e.touches[0]:e;t.x=(pt.clientX-r.left)*W/r.width;t.y=(pt.clientY-r.top)*H/r.height}
+  cv.addEventListener('mousemove',pos);cv.addEventListener('touchmove',pos,{passive:true});cv.addEventListener('touchstart',pos,{passive:true});
+  window.addEventListener('keydown',function(e){if(e.key.indexOf('Arrow')===0){keys[e.key]=1;if(document.activeElement===document.body)e.preventDefault()}});
+  window.addEventListener('keyup',function(e){delete keys[e.key]});
+  function loop(n){
+    if(keys.ArrowLeft)t.x=p.x-80;if(keys.ArrowRight)t.x=p.x+80;if(keys.ArrowUp)t.y=p.y-80;if(keys.ArrowDown)t.y=p.y+80;
+    p.x+=(t.x-p.x)*.12;p.y+=(t.y-p.y)*.12;
+    p.x=Math.max(p.s/2,Math.min(W-p.s/2,p.x));p.y=Math.max(p.s/2,Math.min(H-p.s/2,p.y));
+    c.clearRect(0,0,W,H);
+    c.strokeStyle='#232963';c.lineWidth=1;
+    for(var x=0;x<W;x+=40){c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke()}
+    for(var y=0;y<H;y+=40){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}
+    coins.forEach(function(k,i){
+      var sq=Math.abs(Math.cos(n/300+k.ph));
+      c.fillStyle='#f5b83d';c.beginPath();c.ellipse(k.x,k.y,k.r*(.35+.65*sq),k.r,0,0,7);c.fill();
+      c.strokeStyle='#14183a';c.lineWidth=3;c.stroke();
+      if(Math.abs(k.x-p.x)<p.s/2+k.r&&Math.abs(k.y-p.y)<p.s/2+k.r){coins.splice(i,1);spawn();score++;el.textContent=score}
+    });
+    c.fillStyle='#ff6b5b';c.fillRect(p.x-p.s/2,p.y-p.s/2,p.s,p.s);
+    c.fillStyle='#14183a';c.fillRect(p.x-9,p.y-7,6,6);c.fillRect(p.x+3,p.y-7,6,6);
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
