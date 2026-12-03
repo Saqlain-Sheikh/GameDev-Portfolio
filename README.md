@@ -46,11 +46,11 @@ A 3D coin collection game featuring player movement, collectible coins, and game
 
 **Gameplay Screenshots:**
 
-![Coin Collection Screenshot 1](Screenshots/Coin%20Collection-Game/coin%201.png)
+![Coin Collection Screenshot 1](<Screenshots/Coin Collection-Game/coin 1.png>)
 
-![Coin Collection Screenshot 2](Screenshots/Coin%20Collection-Game/coin%202.png)
+![Coin Collection Screenshot 2](<Screenshots/Coin Collection-Game/coin 2.png>)
 
-![Coin Collection Screenshot 3](Screenshots/Coin%20Collection-Game/coin%203.png)
+![Coin Collection Screenshot 3](<Screenshots/Coin Collection-Game/coin 3.png>)
 
 ---
 
@@ -62,11 +62,11 @@ An action-based 3D game featuring bird smashing gameplay, interactive environmen
 
 **Gameplay Screenshots:**
 
-![Bird Smash Adventure Screenshot 1](Screenshots/Bird%20Smash%20Adventure-Game/bird%201.png)
+![Bird Smash Screenshot 1](<Screenshots/Bird Smash Adventure-Game/bird 1.png>)
 
-![Bird Smash Adventure Screenshot 2](Screenshots/Bird%20Smash%20Adventure-Game/bird%202.png)
+![Bird Smash Screenshot 2](<Screenshots/Bird Smash Adventure-Game/bird 2.png>)
 
-![Bird Smash Adventure Screenshot 3](Screenshots/Bird%20Smash%20Adventure-Game/bird%203.png)
+![Bird Smash Screenshot 3](<Screenshots/Bird Smash Adventure-Game/bird 3.png>)
 
 ---
 
