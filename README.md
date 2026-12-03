@@ -38,35 +38,35 @@ I enjoy developing gameplay mechanics, implementing character controllers, worki
 
 ## Game Development Projects
 
-### 1. Arrow Puzzle Game
+### 1. Coin Collection Game
 
-A 2D puzzle game featuring arrow-based movement and puzzle-solving mechanics.
+A 3D coin collection game featuring player movement, collectible coins, and gameplay mechanics.
 
 **Technologies:** Unity, C#
 
 **Gameplay Screenshots:**
 
-![Arrow Puzzle Screenshot 1](Screenshots/Arrow-Puzzle/arrow%201.png)
+![Coin Collection Screenshot 1](Screenshots/Coin%20Collection-Game/coin%201.png)
 
-![Arrow Puzzle Screenshot 2](Screenshots/Arrow-Puzzle/arrow%202.png)
+![Coin Collection Screenshot 2](Screenshots/Coin%20Collection-Game/coin%202.png)
 
-![Arrow Puzzle Screenshot 3](Screenshots/Arrow-Puzzle/arrow%203.png)
+![Coin Collection Screenshot 3](Screenshots/Coin%20Collection-Game/coin%203.png)
 
 ---
 
-### 2. Open World Car Simulator
+### 2. Bird Smash Adventure
 
-A 3D driving project featuring vehicle controls, character movement, and vehicle enter/exit functionality.
+An action-based 3D game featuring bird smashing gameplay, interactive environments, and multiple levels.
 
-**Technologies:** Unity, C#, RCC, Invector
+**Technologies:** Unity, C#, Rigidbody Physics
 
 **Gameplay Screenshots:**
 
-![Open World Car Screenshot 1](Screenshots/Open%20World-Game/open%201.png)
+![Bird Smash Adventure Screenshot 1](Screenshots/Bird%20Smash%20Adventure-Game/bird%201.png)
 
-![Open World Car Screenshot 2](Screenshots/Open%20World-Game/open%202.png)
+![Bird Smash Adventure Screenshot 2](Screenshots/Bird%20Smash%20Adventure-Game/bird%202.png)
 
-![Open World Car Screenshot 3](Screenshots/Open%20World-Game/open%203.png)
+![Bird Smash Adventure Screenshot 3](Screenshots/Bird%20Smash%20Adventure-Game/bird%203.png)
 
 ---
 
